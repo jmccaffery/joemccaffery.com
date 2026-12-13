@@ -55,6 +55,9 @@ jobs:
             IdentityFile ~/.ssh/id_deploy
             IdentitiesOnly yes
             BatchMode yes
+            ControlMaster auto
+            ControlPath ~/.ssh/cm-%r@%h:%p
+            ControlPersist 120
           CFG
           sed -i 's/^          //' ~/.ssh/config
           ssh-keyscan -p "${SSH_PORT:-22}" "$SSH_HOST" >> ~/.ssh/known_hosts 2>/dev/null
@@ -63,9 +66,11 @@ jobs:
       - name: Upload
         run: |
           MAIN=$(ssh bluehost "uapi DomainInfo list_domains" | awk '/main_domain:/{print $2}')
+          # One SSH login for all folders: Bluehost refuses rapid repeat logins.
+          NAMES=$(for d in pages/*/; do basename "$d"; done)
+          ssh bluehost "cd ~/$WEB_ROOT && mkdir -p $(echo $NAMES)"
           for d in pages/*/; do
             name=$(basename "$d")
-            ssh bluehost "mkdir -p ~/$WEB_ROOT/$name"
             rsync -rlptz -e ssh "$d" "bluehost:$WEB_ROOT/$name/"
             echo "Live at https://$MAIN/$name/" >> "$GITHUB_STEP_SUMMARY"
             curl -fsS -o /dev/null -w "$name: HTTP %{http_code}\n" "https://$MAIN/$name/" || echo "::warning::$name did not answer yet."
