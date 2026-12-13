@@ -1,0 +1,28 @@
+{
+ "kicker": "Track & field archive",
+ "description": "Results and coverage of Cody Walsh's track career at St. Francis High School.",
+ "noindex": true,
+ "player": {
+  "name": "Cody Walsh",
+  "position": "Sprinter",
+  "high_school": "St. Francis",
+  "class": "Class of 2027"
+ },
+ "seasons": [
+  {
+   "id": "2026",
+   "tab": "2026",
+   "title": "2026 · St. Francis Golden Knights",
+   "line": "Season bests: 100m 11.18 · 200m 22.56 · 400m 50.45 (team best)",
+   "honors": ["Nike Outdoor Nationals champion, boys' 4x200 relay (Emerging Elite division), June 2026"],
+   "items": [
+    {"date": "2026-09-12", "date_label": "Sep 12, 2026", "title": "Video: July 2026 Nike Outdoor National Championships 4x200", "outlet": "MaxPreps (video)", "url": "https://www.maxpreps.com/ca/la-canada/st-francis-golden-knights/athletes/delano-rock/media/videos/?careerid=97tu5uijulhue&videoid=dbb3454a-bb6f-4aeb-ad60-442572b2e282", "note": "St. Francis in lane 1, anchored to the gold medal"},
+    {"date": "2026-06-22", "date_label": "June 18-22, 2026", "title": "Nike Outdoor Nationals 2026: St. Francis wins the Emerging Elite boys' 4x200", "outlet": "MileSplit (results)", "url": "https://www.milesplit.com/meets/745536-nike-outdoor-nationals-2026/results/1309565/raw", "star": true, "note": "1st in 1:29.40 · Tyler Ostrom, Cody Walsh, Drake Radmacher, Delano Rock"}
+   ]
+  }
+ ],
+ "links": [
+  {"title": "Athletic.net track profile", "url": "https://www.athletic.net/athlete/24490301/track-and-field"},
+  {"title": "St. Francis track & field roster", "url": "https://gogoldenknights.net/sports/mens-track-and-field/roster/cody-walsh/559"}
+ ]
+}

@@ -81,7 +81,7 @@ $name = $player['name'] ?? '';
   <div class="wrap">
     <div class="kicker"><?= h($data['kicker'] ?? 'Career archive') ?></div>
     <h1><?= h($name) ?></h1>
-    <p class="bio"><?= h(implode(' · ', array_filter([$player['position'] ?? '', $player['hometown'] ?? '', isset($player['high_school']) ? $player['high_school'] . ' High School' : '', $player['college'] ?? '']))) ?></p>
+    <p class="bio"><?= h(implode(' · ', array_filter([$player['position'] ?? '', $player['hometown'] ?? '', isset($player['high_school']) ? $player['high_school'] . ' High School' : '', $player['class'] ?? '', $player['college'] ?? '']))) ?></p>
   </div>
 </header>
 
@@ -103,7 +103,7 @@ $name = $player['name'] ?? '';
     <ol class="stories">
     <?php foreach ($s['items'] ?? [] as $it): ?>
       <li class="<?= !empty($it['star']) ? 'star' : '' ?>">
-        <div class="date"><?= h(nice_date($it['date'])) ?></div>
+        <div class="date"><?= h($it['date_label'] ?? nice_date($it['date'])) ?></div>
         <div>
           <a class="title" href="<?= h($it['url']) ?>" rel="noopener" target="_blank"><?= h($it['title']) ?></a>
           <div class="meta">

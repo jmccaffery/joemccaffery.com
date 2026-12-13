@@ -2,12 +2,12 @@
 
 Joe McCaffery's personal site on Bluehost (main domain).
 
-## /nolan
+## Athlete archive pages
 
-`nolan/` is an archive of news coverage of Nolan McCaffery's pitching career, from the Missoula Mavericks to the University of Jamestown.
+Each folder in `pages/` is one page on the site: `pages/nolan` is joemccaffery.com/nolan, `pages/cody` is /cody, and `pages/brooks` is /brooks.
 
-- `nolan/stories.json` holds the stories, grouped by season. Add a story there and push.
-- `nolan/index.php` renders the page from that file (PHP 8, no database).
-- `.github/workflows/deploy.yml` uploads `nolan/` to `public_html/nolan` over SSH on every push to `main`.
+- `pages/<name>/stories.json` holds that athlete's stories, grouped by season. Add a story there and push. `"noindex": true` hides a page from search engines.
+- `templates/archive.php` renders every page (PHP 8, no database). The deploy copies it into each folder as `index.php`.
+- `.github/workflows/deploy.yml` uploads every `pages/<name>/` to `public_html/<name>` over SSH on each push to `main`.
 
-The workflow needs these repository secrets, the same values as Griz Fan News: `SSH_HOST`, `SSH_USER`, `SSH_PRIVATE_KEY`, and `SSH_PORT` / `SSH_KEY_PASSPHRASE` if you use them.
+The workflow needs these repository secrets: `SSH_HOST`, `SSH_USER`, `SSH_PRIVATE_KEY`, and `SSH_KEY_PASSPHRASE` if the key has one.

@@ -1,0 +1,74 @@
+{
+ "kicker": "Baseball archive",
+ "description": "Coverage of Brooks Freebourn's baseball career at Gonzaga Prep.",
+ "noindex": true,
+ "player": {
+  "name": "Brooks Freebourn",
+  "position": "Outfielder / right-handed pitcher",
+  "high_school": "Gonzaga Prep",
+  "class": "Class of 2028"
+ },
+ "seasons": [
+  {
+   "id": "2026",
+   "tab": "2026",
+   "title": "2026 · USA Prime INW 16U",
+   "subtitle": "Also listed with the USA Prime Southeast Scout Team (15U)",
+   "honors": [
+    "Perfect Game 16U All-Tournament Team, 2026 Summer Kick Off (Tacoma, June 25-28)"
+   ],
+   "items": [
+    {
+     "date": "2026-06-28",
+     "date_label": "June 25-28, 2026",
+     "title": "2026 PG 16U Summer Kick Off: USA Prime INW 16U reaches the championship game",
+     "outlet": "Perfect Game (results)",
+     "url": "https://www.perfectgame.org/PGBA/Team/default.aspx?orgid=88919&orgteamid=274748&team=1017945&Year=2026",
+     "star": true,
+     "note": "Runner-up after a 6-3 title-game loss · Brooks named to the All-Tournament Team"
+    }
+   ]
+  },
+  {
+   "id": "2025",
+   "tab": "2025",
+   "title": "2025 · Showcase season",
+   "items": [
+    {
+     "date": "2025-10-31",
+     "title": "West Coast Super Sophomore Games Spotlight - OF Brooks Freebourn",
+     "outlet": "Prep Baseball Report",
+     "url": "https://www.prepbaseballreport.com/news/WA/west-coast-super-sophomore-games-spotlight---of-brooks-freebourn",
+     "star": true,
+     "note": "Invite-only event · personal bests in exit velocity and outfield arm strength"
+    },
+    {
+     "date": "2025-08-08",
+     "date_label": "Aug 2025",
+     "title": "2025 Pacific Northwest State Games (invite-only)",
+     "outlet": "Prep Baseball Report (event)",
+     "url": "https://www.prepbaseballreport.com/event/BC/2025-pnw-state-games",
+     "note": "Selected as a 2028 outfielder"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "title": "Perfect Game profile",
+   "url": "https://www.perfectgame.org/Players/Playerprofile.aspx?ID=1250658"
+  },
+  {
+   "title": "Prep Baseball Report profile",
+   "url": "https://www.prepbaseballreport.com/profiles/WA/brooks-freebourn"
+  },
+  {
+   "title": "Baseball Northwest profile",
+   "url": "https://baseballnorthwest.com/profiles/brooks-freebourn"
+  },
+  {
+   "title": "MaxPreps profile",
+   "url": "https://www.maxpreps.com/wa/spokane/gonzaga-prep-bullpups/athletes/brooks-freebourn/?careerid=fclvhbpo9t0bb"
+  }
+ ]
+}
