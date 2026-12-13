@@ -80,7 +80,7 @@ $name = $player['name'] ?? 'Nolan McCaffery';
   <div class="wrap">
     <div class="kicker">Pitching career archive</div>
     <h1><?= h($name) ?></h1>
-    <p class="bio"><?= h(implode(' · ', array_filter([$player['position'] ?? '', $player['hometown'] ?? '', isset($player['high_school']) ? $player['high_school'] . ' High School' : '']))) ?></p>
+    <p class="bio"><?= h(implode(' · ', array_filter([$player['position'] ?? '', $player['hometown'] ?? '', isset($player['high_school']) ? $player['high_school'] . ' High School' : '', $player['college'] ?? '']))) ?></p>
   </div>
 </header>
 
