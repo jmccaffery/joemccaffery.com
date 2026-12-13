@@ -1,0 +1,457 @@
+{
+ "player": {
+  "name": "Nolan McCaffery",
+  "position": "Right-handed pitcher",
+  "hometown": "Missoula, Montana",
+  "high_school": "Missoula Sentinel"
+ },
+ "seasons": [
+  {
+   "id": "2026",
+   "title": "2026 · University of Jamestown",
+   "subtitle": "First NCAA Division II season in the NSIC",
+   "line": "11 starts · 2-5 · 7.81 ERA · 40.1 IP · 24 K · 1 complete-game shutout",
+   "honors": [
+    "NSIC Pitcher of the Week, March 9, 2026"
+   ],
+   "items": [
+    {
+     "date": "2026-05-16",
+     "title": "Young Jimmies gain experience at Division II level",
+     "outlet": "Jamestown Sun",
+     "url": "https://www.jamestownsun.com/sports/college/young-jimmies-gain-experience-at-division-ii-level",
+     "note": "Season wrap-up, with a photo of Nolan pitching against Northern State"
+    },
+    {
+     "date": "2026-04-29",
+     "title": "Jimmies swept by USF",
+     "outlet": "University of Jamestown",
+     "url": "https://jimmiepride.com/news/2026/4/29/baseball-jimmies-swept-by-usf.aspx",
+     "note": "at Sioux Falls, L 3-6 · 4.2 IP, 9 H, 5 R"
+    },
+    {
+     "date": "2026-04-22",
+     "title": "Jimmies see late lead slip away against UMary",
+     "outlet": "University of Jamestown",
+     "url": "https://jimmiepride.com/news/2026/4/22/baseball-jimmies-see-late-lead-slip-away-against-umary.aspx",
+     "note": "vs. UMary, L 7-10 · 5.0 IP, 3 H, 5 R, 2 K",
+     "also": [
+      {
+       "outlet": "Jamestown Sun",
+       "url": "https://www.jamestownsun.com/sports/college/jimmies-see-late-lead-slip-away-against-umary"
+      }
+     ]
+    },
+    {
+     "date": "2026-04-15",
+     "title": "Jimmies split doubleheader with NSU",
+     "outlet": "University of Jamestown",
+     "url": "https://jimmiepride.com/news/2026/4/15/baseball-jimmies-split-doubleheader-with-nsu.aspx",
+     "note": "vs. Northern State, W 10-9 · Win, 5.0 IP, 6 H, 2 R, 3 K",
+     "also": [
+      {
+       "outlet": "NewsDakota",
+       "url": "https://www.newsdakota.com/2026/04/15/home-at-last-uj-baseball-splits-26-home-openers/"
+      }
+     ]
+    },
+    {
+     "date": "2026-04-08",
+     "title": "Jimmies split doubleheader with Bemidji State",
+     "outlet": "Jamestown Sun",
+     "url": "https://www.jamestownsun.com/sports/college/jimmies-split-doubleheader-with-bemidji-state",
+     "note": "vs. Bemidji State, L 7-9 · 1.0 IP, 6 H, 6 R",
+     "also": [
+      {
+       "outlet": "University of Jamestown",
+       "url": "https://jimmiepride.com/news/2026/4/8/baseball-jimmies-split-wednesday-doubleheader-with-bemidji-state.aspx"
+      },
+      {
+       "outlet": "NewsDakota",
+       "url": "https://www.newsdakota.com/2026/04/08/uj-baseball-battles-for-win-bemidji-state-comes-back-for-dh-split/"
+      }
+     ]
+    },
+    {
+     "date": "2026-04-01",
+     "title": "Jimmies rally for ninth-inning win to earn split with Minot State",
+     "outlet": "University of Jamestown",
+     "url": "https://jimmiepride.com/news/2026/4/1/baseball-jimmies-rally-for-ninth-inning-win-to-earn-split-with-minot-state.aspx",
+     "note": "vs. Minot State, L 5-9 · 3.1 IP, 6 H, 3 R",
+     "also": [
+      {
+       "outlet": "NewsDakota",
+       "url": "https://www.newsdakota.com/2026/04/01/jimmie-baseball-scores-in-9th-to-earn-split-with-minot-st/"
+      }
+     ]
+    },
+    {
+     "date": "2026-03-21",
+     "title": "Jimmies swept by Golden Eagles in Saturday doubleheader",
+     "outlet": "University of Jamestown",
+     "url": "https://jimmiepride.com/news/2026/3/21/baseball-jimmies-swept-by-golden-eagles-in-saturday-doubleheader.aspx",
+     "note": "vs. Minnesota Crookston, L 6-11 · 3.1 IP, 8 H, 6 R (2 ER)",
+     "also": [
+      {
+       "outlet": "NewsDakota",
+       "url": "https://www.newsdakota.com/2026/03/22/minnesota-crookston-bashes-jimmie-baseball-in-dh-sweep/"
+      }
+     ]
+    },
+    {
+     "date": "2026-03-13",
+     "title": "Jimmies drop tough contest to #18 Augustana",
+     "outlet": "University of Jamestown",
+     "url": "https://jimmiepride.com/news/2026/3/13/baseball-jimmies-drop-tough-contest-to-18-augustana.aspx",
+     "note": "vs. #18 Augustana, L 7-10 · 3.0 IP, 5 H, 4 R · started a triple play",
+     "also": [
+      {
+       "outlet": "NewsDakota",
+       "url": "https://www.newsdakota.com/2026/03/13/jimmies-lose-again-to-augie-but-stay-competitive-turn-triple-play/"
+      }
+     ]
+    },
+    {
+     "date": "2026-03-09",
+     "title": "Nolan McCaffery named NSIC Pitcher of the Week",
+     "outlet": "University of Jamestown",
+     "url": "https://jimmiepride.com/news/2026/3/9/baseball-nolan-mccaffery-named-nsic-pitcher-of-the-week.aspx",
+     "star": true,
+     "also": [
+      {
+       "outlet": "NewsDakota",
+       "url": "https://www.newsdakota.com/2026/03/09/jamestowns-mccaffery-named-nsic-pitcher-of-the-week/"
+      },
+      {
+       "outlet": "Jamestown Sun",
+       "url": "https://www.jamestownsun.com/sports/college/nolan-mccaffery-named-nsic-pitcher-of-the-week"
+      }
+     ]
+    },
+    {
+     "date": "2026-03-08",
+     "title": "Jimmies blank CSP behind McCaffery's gem",
+     "outlet": "University of Jamestown",
+     "url": "https://jimmiepride.com/news/2026/3/8/baseball-jimmies-blank-csp-behind-mccafferys-gem.aspx",
+     "star": true,
+     "note": "vs. Concordia-St. Paul, W 11-0 · Win, 7.0 IP, 3 H, 0 R, 1 BB, 7 K · first career complete game and shutout",
+     "also": [
+      {
+       "outlet": "NewsDakota",
+       "url": "https://www.newsdakota.com/2026/03/08/mccaffery-jimmie-baseball-blank-csp/"
+      }
+     ]
+    },
+    {
+     "date": "2026-03-01",
+     "title": "Jimmies face Seton Hill in Florida doubleheader",
+     "outlet": "University of Jamestown",
+     "url": "https://jimmiepride.com/news/2026/3/1/baseball-jimmies-face-seton-hill-in-florida-doubleheader.aspx",
+     "note": "vs. Seton Hill, L 2-4 · 1.0 IP, 1 R (0 ER)",
+     "also": [
+      {
+       "outlet": "NewsDakota",
+       "url": "https://www.newsdakota.com/2026/03/01/seton-hill-sweeps-sends-jimmie-baseball-to-1-11"
+      }
+     ]
+    },
+    {
+     "date": "2026-02-24",
+     "title": "Jimmies wrap up opening NSIC series with MSU",
+     "outlet": "University of Jamestown",
+     "url": "https://jimmiepride.com/news/2026/2/24/baseball-jimmies-wrap-up-opening-nsic-series-with-msu.aspx",
+     "note": "at Minnesota State, L 4-15 · 4.0 IP, 8 H, 8 R",
+     "also": [
+      {
+       "outlet": "NewsDakota",
+       "url": "https://www.newsdakota.com/2026/02/24/uj-baseball-swept-again-by-minnesota-st/"
+      }
+     ]
+    },
+    {
+     "date": "2026-02-15",
+     "title": "Fifth-inning sends Jimmies to defeat at UCCS",
+     "outlet": "University of Jamestown",
+     "url": "https://jimmiepride.com/news/2026/2/15/baseball-fifth-inning-sends-jimmies-to-defeat-at-uccs.aspx",
+     "note": "at UCCS, L 7-16 · 3.0 IP, 3 H, 2 R, 4 K"
+    }
+   ]
+  },
+  {
+   "id": "2025",
+   "title": "2025 · University of Jamestown",
+   "line": "1 start · 1-0 · 4.0 IP",
+   "items": [
+    {
+     "date": "2025-04-15",
+     "title": "Baseball wins twice over Briar Cliff",
+     "outlet": "University of Jamestown",
+     "url": "https://jimmiepride.com/news/2025/4/15/baseball-wins-twice-over-briar-cliff.aspx",
+     "star": true,
+     "note": "vs. Briar Cliff, W 15-4 · Win in his first Jamestown appearance, 4.0 IP, 5 H, 3 R",
+     "also": [
+      {
+       "outlet": "NewsDakota",
+       "url": "https://www.newsdakota.com/2025/04/15/jimmies-rally-for-last-ab-win-then-pound-briar-cliff-in-baseball-sweep/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2023",
+   "title": "2023 · University of Jamestown",
+   "items": [
+    {
+     "date": "2023-04-25",
+     "title": "Laurel baseball player Ryne Clausen commits to playing for Jamestown",
+     "outlet": "406mtsports",
+     "url": "https://406mtsports.com/baseball/legion/laurel-baseball-player-ryne-clausen-commits-to-playing-for-jamestown/article_609f72fc-e3a9-11ed-b72a-2729ab301cbc.html",
+     "paid": true
+    }
+   ]
+  },
+  {
+   "id": "2022",
+   "title": "2022 · Missoula Mavericks",
+   "subtitle": "American Legion AA · committed to Jamestown",
+   "items": [
+    {
+     "date": "2022-07-23",
+     "title": "Missoula Mavericks avenge loss to Lethbridge Elks",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_f57730a6-e73f-51ea-a40b-268ac678f293.html",
+     "paid": true
+    },
+    {
+     "date": "2022-07-19",
+     "title": "Sweep of Medicine Hat puts Missoula Mavericks in good spot ahead of state",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_c4d74867-8445-5fa9-8f4c-552d4781e643.html",
+     "paid": true
+    },
+    {
+     "date": "2022-07-18",
+     "title": "Missoula Mavericks blast Medicine Hat for doubleheader sweep",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_f571688c-063b-5495-8705-26716b9b205b.html",
+     "paid": true
+    },
+    {
+     "date": "2022-07-15",
+     "title": "Class of 2022 college recruit tracker",
+     "outlet": "406mtsports",
+     "url": "https://missoulian.com/sports/high-school/article_102c58b0-8a84-5038-9107-25c30260411c.html",
+     "paid": true
+    },
+    {
+     "date": "2022-07-13",
+     "title": "Missoula Mavericks sweep Bozeman Bucks on road",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_ad3913d9-04cb-5149-8478-8e4be0a1ccd3.html",
+     "paid": true
+    },
+    {
+     "date": "2022-07-06",
+     "title": "Helena Senators sweep Missoula Mavericks in duel of surging teams",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_ec0a4594-4c16-5cca-b018-182e7f3992d1.html",
+     "paid": true
+    },
+    {
+     "date": "2022-06-24",
+     "title": "Missoula Mavericks fall short in comeback bid against Great Falls Chargers",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_a8a45874-81e3-53b0-94a8-4e241c67d788.html",
+     "paid": true
+    },
+    {
+     "date": "2022-06-16",
+     "title": "Missoula Mavs throw 2-hitter, rally for win in opener of Dwight Church Memorial Tournament",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_dfe527f5-9c1b-5e2a-b24e-e2e545a6a8f5.html",
+     "paid": true
+    },
+    {
+     "date": "2022-05-22",
+     "title": "Missoula Mavericks' pitchers shine in sweep of Bozeman Bucks",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_86a5de80-93d7-5d2c-94da-65269f5bb88b.html",
+     "paid": true
+    },
+    {
+     "date": "2022-05-10",
+     "title": "Missoula Big Sky's Gabbie Hasskamp signs with track & field powerhouse Northern Arizona",
+     "outlet": "406mtsports",
+     "url": "https://missoulian.com/sports/high-school/track-and-field/article_f03c288d-275d-5c8c-8ebe-ddbb74f5ee81.html",
+     "paid": true
+    },
+    {
+     "date": "2022-05-04",
+     "title": "McCaffery, Nurse combine to throw no-hitter as Missoula Mavs beat Helena Senators",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_d7014973-f267-5261-bb76-b3f07d21db0f.html",
+     "paid": true,
+     "star": true,
+     "note": "Combined no-hitter with Aven Nurse"
+    },
+    {
+     "date": "2022-04-30",
+     "title": "Missoula Mavericks split with Great Falls Chargers",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_7c9cd8e9-1280-5da7-92dd-51b1924c6a17.html",
+     "paid": true
+    },
+    {
+     "date": "2022-04-09",
+     "title": "Missoula Mavericks split with Great Falls Chargers in debut doubleheader",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_24ad493f-8c48-5c5d-8f57-57a74e2cec15.html",
+     "paid": true
+    }
+   ]
+  },
+  {
+   "id": "2021",
+   "title": "2021 · Missoula Mavericks",
+   "subtitle": "American Legion AA",
+   "items": [
+    {
+     "date": "2021-07-22",
+     "title": "Script flipped: Missoula Mavericks red-hot run has them vying for top state seed",
+     "outlet": "MTN Sports",
+     "url": "https://www.montanasports.com/sports/baseball/script-flipped-missoula-mavericks-red-hot-run-has-them-vying-for-top-state-seed",
+     "note": "Back from injury"
+    },
+    {
+     "date": "2021-07-20",
+     "title": "Missoula Mavericks sweep Great Falls on the road",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_b56b6053-346e-5308-86b9-414aaa69801d.html",
+     "paid": true
+    },
+    {
+     "date": "2021-05-16",
+     "title": "Mitch Spinetta hits for the cycle as Class A Bitterroot Red Sox beat Class AA Missoula Mavericks",
+     "outlet": "406mtsports",
+     "url": "https://missoulian.com/sports/baseball/legion/article_6b9bf290-51ec-5e86-92c2-ef43f2b5955a.html",
+     "paid": true
+    },
+    {
+     "date": "2021-05-08",
+     "title": "Missoula Mavericks drop 2 games in Billings as losing streak hits 9",
+     "outlet": "406mtsports",
+     "url": "https://missoulian.com/sports/baseball/legion/article_242bafcb-e7bc-50c5-b110-7f0c7a8110a7.html",
+     "paid": true
+    },
+    {
+     "date": "2021-04-18",
+     "title": "A quadruple play? Missoula Sentinel's Zach Hangas eyes 4th state title this year as Missoula Mavericks begin season",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_e6c6be3c-3841-5021-8ecd-763699e45833.html",
+     "paid": true
+    }
+   ]
+  },
+  {
+   "id": "2020",
+   "title": "2020 · Missoula Mavericks",
+   "subtitle": "American Legion AA",
+   "items": [
+    {
+     "date": "2020-08-05",
+     "title": "State AA Legion: Big inning lifts Kalispell over Missoula",
+     "outlet": "406mtsports",
+     "url": "https://406mtsports.com/baseball/legion/state-aa-legion-big-inning-lifts-kalispell-over-missoula/article_9b87a935-8579-5fc6-8d74-900ef6077ba3.html",
+     "paid": true
+    },
+    {
+     "date": "2020-07-27",
+     "title": "Billings Scarlets split Legion doubleheader with visiting Missoula Mavericks",
+     "outlet": "Billings Gazette",
+     "url": "https://billingsgazette.com/sports/local/article_b02b769f-516f-5618-a737-9ce9b269f9de.html",
+     "paid": true
+    },
+    {
+     "date": "2020-07-22",
+     "title": "Missoula Mavericks split with Helena Senators in final homestand",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_1fecef75-4146-5781-b739-b90ef708a1da.html",
+     "paid": true
+    },
+    {
+     "date": "2020-07-17",
+     "title": "Missoula Mavericks drop two to Bozeman",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_1ca61b32-6f46-5f10-b58d-a6dcfac4d6b5.html",
+     "paid": true
+    },
+    {
+     "date": "2020-07-07",
+     "title": "Missoula Mavericks squander late lead in loss at Helena",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_73eac9f6-7de1-599e-8303-3d967a394402.html",
+     "paid": true
+    },
+    {
+     "date": "2020-07-04",
+     "title": "Mavericks fall to Rocky Mountain, likely to play for third at Firecracker tournament",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_8109fe39-cf23-57cc-ab17-1086c4d1a66a.html",
+     "paid": true
+    },
+    {
+     "date": "2020-06-23",
+     "title": "Missoula Mavericks, Billings Royals split Tuesday doubleheader",
+     "outlet": "Billings Gazette",
+     "url": "https://billingsgazette.com/sports/baseball/legion/article_1d200b09-a25a-576b-ae0a-cd7746ed1527.html",
+     "paid": true
+    },
+    {
+     "date": "2020-06-18",
+     "title": "Youngster Nolan McCaffery displays pitching potential as Missoula Mavericks win Memorial Tournament opener",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_11e97a1a-7d52-5ece-95a7-bf6ffcbb2b88.html",
+     "paid": true,
+     "star": true
+    },
+    {
+     "date": "2020-06-09",
+     "title": "Bridger Johnson, Missoula Mavericks break out bats to sweep 1st home conference series",
+     "outlet": "Missoulian",
+     "url": "https://missoulian.com/sports/baseball/legion/article_bd6537d7-ddae-50f7-9dca-d97fbf2f2002.html",
+     "paid": true
+    },
+    {
+     "date": "2020-05-31",
+     "title": "Missoula Mavericks forge split in Sunday games at Billings",
+     "outlet": "406mtsports",
+     "url": "https://missoulian.com/sports/baseball/legion/article_6d148c20-c11f-5461-881d-d2e5fae67ca5.html",
+     "paid": true
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "title": "University of Jamestown roster bio",
+   "url": "https://jimmiepride.com/sports/baseball/roster/nolan-mccaffery/19327"
+  },
+  {
+   "title": "Jamestown 2026 stats",
+   "url": "https://jimmiepride.com/sports/baseball/stats/2026"
+  },
+  {
+   "title": "Perfect Game profile",
+   "url": "https://www.perfectgame.org/Players/PlayerProfile.aspx?ID=821373"
+  },
+  {
+   "title": "Missoula Mavericks roster, 2021",
+   "url": "https://www.missoulamavericks.com/roster_players/43889141?subseason=731715"
+  },
+  {
+   "title": "2020 Mavericks highlights (YouTube)",
+   "url": "https://www.youtube.com/watch?v=0H-r8B6-kLg"
+  }
+ ]
+}
