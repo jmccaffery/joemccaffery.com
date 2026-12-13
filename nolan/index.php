@@ -21,14 +21,15 @@ foreach ($seasons as $s) {
         if (($it['date'] ?? '') > $updated) $updated = $it['date'];
     }
 }
-$name = $player['name'] ?? 'Nolan McCaffery';
+$name = $player['name'] ?? '';
 ?><!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title><?= h($name) ?> · Pitching career archive</title>
-<meta name="description" content="Every news story about <?= h($name) ?>'s pitching career, from the Missoula Mavericks to the University of Jamestown.">
+<?php if (!empty($data['noindex'])): ?><meta name="robots" content="noindex"><?php endif; ?>
+<title><?= h($name) ?> · <?= h($data['kicker'] ?? 'Career archive') ?></title>
+<meta name="description" content="<?= h($data['description'] ?? '') ?>">
 <style>
   :root {
     --ink: #1c1c1c; --muted: #6b6b6b; --line: #e4e0da; --paper: #fbfaf7;
@@ -78,7 +79,7 @@ $name = $player['name'] ?? 'Nolan McCaffery';
 <body>
 <header>
   <div class="wrap">
-    <div class="kicker">Pitching career archive</div>
+    <div class="kicker"><?= h($data['kicker'] ?? 'Career archive') ?></div>
     <h1><?= h($name) ?></h1>
     <p class="bio"><?= h(implode(' · ', array_filter([$player['position'] ?? '', $player['hometown'] ?? '', isset($player['high_school']) ? $player['high_school'] . ' High School' : '', $player['college'] ?? '']))) ?></p>
   </div>
@@ -87,7 +88,7 @@ $name = $player['name'] ?? 'Nolan McCaffery';
 <nav class="seasons" aria-label="Seasons">
   <div class="wrap">
   <?php foreach ($seasons as $s): ?>
-    <a href="#s<?= h($s['id']) ?>"><?= h(explode(' · ', $s['title'])[0]) ?> <?= h(str_contains($s['title'], 'Mavericks') ? 'Mavs' : 'Jimmies') ?></a>
+    <a href="#s<?= h($s['id']) ?>"><?= h($s['tab'] ?? explode(' · ', $s['title'])[0]) ?></a>
   <?php endforeach; ?>
   </div>
 </nav>
@@ -126,7 +127,7 @@ $name = $player['name'] ?? 'Nolan McCaffery';
     <?php foreach ($links as $l): ?><li><a href="<?= h($l['url']) ?>" rel="noopener" target="_blank"><?= h($l['title']) ?></a></li><?php endforeach; ?>
   </ul>
   <?php endif; ?>
-  <p><?= $total ?> stories · latest <?= h(nice_date($updated)) ?>. ★ marks stories about Nolan; <span class="paid" style="margin-left:0">$</span> means the outlet needs a subscription.</p>
+  <p><?= $total ?> stories · latest <?= h(nice_date($updated)) ?>. ★ marks stories about <?= h(explode(' ', $name)[0]) ?>; <span class="paid" style="margin-left:0">$</span> means the outlet needs a subscription.</p>
 </footer>
 </main>
 </body>

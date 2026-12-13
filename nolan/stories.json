@@ -1,4 +1,6 @@
 {
+ "kicker": "Pitching career archive",
+ "description": "Every news story about Nolan McCaffery's pitching career, from the Missoula Mavericks to the University of Jamestown.",
  "player": {
   "name": "Nolan McCaffery",
   "position": "Right-handed pitcher",
@@ -176,7 +178,8 @@
      "url": "https://jimmiepride.com/news/2026/2/15/baseball-fifth-inning-sends-jimmies-to-defeat-at-uccs.aspx",
      "note": "at UCCS, L 7-16 · 3.0 IP, 3 H, 2 R, 4 K"
     }
-   ]
+   ],
+   "tab": "2026 Jimmies"
   },
   {
    "id": "2025",
@@ -197,7 +200,8 @@
       }
      ]
     }
-   ]
+   ],
+   "tab": "2025 Jimmies"
   },
   {
    "id": "2023",
@@ -210,7 +214,8 @@
      "url": "https://406mtsports.com/baseball/legion/laurel-baseball-player-ryne-clausen-commits-to-playing-for-jamestown/article_609f72fc-e3a9-11ed-b72a-2729ab301cbc.html",
      "paid": true
     }
-   ]
+   ],
+   "tab": "2023 Jimmies"
   },
   {
    "id": "2022",
@@ -310,7 +315,8 @@
      "url": "https://missoulian.com/sports/baseball/legion/article_24ad493f-8c48-5c5d-8f57-57a74e2cec15.html",
      "paid": true
     }
-   ]
+   ],
+   "tab": "2022 Mavs"
   },
   {
    "id": "2021",
@@ -352,7 +358,8 @@
      "url": "https://missoulian.com/sports/baseball/legion/article_e6c6be3c-3841-5021-8ecd-763699e45833.html",
      "paid": true
     }
-   ]
+   ],
+   "tab": "2021 Mavs"
   },
   {
    "id": "2020",
@@ -430,7 +437,8 @@
      "url": "https://missoulian.com/sports/baseball/legion/article_6d148c20-c11f-5461-881d-d2e5fae67ca5.html",
      "paid": true
     }
-   ]
+   ],
+   "tab": "2020 Mavs"
   }
  ],
  "links": [
